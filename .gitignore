@@ -21,3 +21,9 @@ dist/
 
 # 内部 AI 工作文档（只留本地给 agent 用，不同步公开仓库）
 AGENTS.md
+
+# Local private workspace / agent notes
+.local/
+CLAUDE.local.md
+AGENTS.local.md
+*.local.md
